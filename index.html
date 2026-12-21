@@ -73,9 +73,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-siz
 <div class="sub">I Build <span class="hl" id="typed">Websites</span> That<br>Grow Your Business</div>
 <p class="lead">I’m a software engineer helping businesses look professional, attract customers and sell more online with fast, modern and results-driven websites and systems.</p>
 <div class="row"><a href="#contact" class="btn p">Start Your Project →</a><a href="#work" class="btn">▶ View My Work</a></div>
-<p style="margin-top:20px;color:var(--mut);font-size:14px">★★★★★ Trusted by clients worldwide</p>
+<p style="margin-top:20px;color:var(--mut);font-size:14px">Trusted by clients worldwide</p>
 </div>
-<div class="photo" id="photo"><span class="ini">AT</span><img id="pimg" alt="Eng Alol Thiel"><label> Change photo<input type="file" id="pfile" accept="image/*" hidden></label>
+<div class="photo" id="photo"><span class="ini">AT</span><img id="pimg" alt="Eng Alol Thiel"><img class="profile" src="IMG-20250122-WA0011.jpg" alt="Eng Alol Thiel" style="width:135px;height:135px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid #ffcf3f;">
 <span class="chip" style="top:16px;left:14px"> Fast Delivery</span><span class="chip" style="top:60px;right:14px"> 100% Responsive</span></div>
 </div>
 
@@ -141,7 +141,7 @@ var w=["Websites","Online Stores","Software","Systems"],wi=0,ci=0,del=false,el=$
 (function t(){var cur=w[wi];ci+=del?-1:1;el.textContent=cur.slice(0,ci);var sp=del?50:110;if(!del&&ci===cur.length){del=true;sp=1400}else if(del&&ci===0){del=false;wi=(wi+1)%w.length;sp=300}setTimeout(t,sp)})();
 // works
 var W=[["web","Business Website","Corporate site with services and contact."],["web","Online Store","E-commerce with cart and checkout."],["sys","National Examination Database System","Database system managing exam records."],["sys","Hotspot Voucher System","MikroTik hotspot with user manager vouchers."],["web","Landing Page","Campaign page built to convert visitors."]];
-function showW(f){$("works").innerHTML=W.filter(function(x){return f==="all"||x[0]===f}).map(function(x){return '<div class="card"><div class="ic">'+(x[0]==="web"?"🌐":"⚙️")+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>'}).join("")}
+function showW(f){$("works").innerHTML=W.filter(function(x){return f==="all"||x[0]===f}).map(function(x){return '<div class="card"><div class="ic">'+(x[0]==="web"?"":"")+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>'}).join("")}
 showW("all");
 $("flt").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.remove("on")});b.classList.add("on");showW(b.dataset.f)};
 // reveal + counters
