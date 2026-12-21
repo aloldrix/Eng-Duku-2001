@@ -91,9 +91,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-siz
 
 <section id="skills"><span class="eyebrow">• Why choose me</span><h2>Built for Speed, Sales &amp; Success</h2>
 <div class="grid">
-<div class="card rv"><h3>⚡ Fast &amp; SEO Ready</h3><p>Lightweight pages that load quickly and rank well.</p></div>
-<div class="card rv"><h3>📱 Mobile First Design</h3><p>Looks great on every phone, tablet and laptop.</p></div>
-<div class="card rv"><h3>🔒 Secure &amp; Reliable</h3><p>Clean code, safe practices and ongoing support.</p></div></div>
+<div class="card rv"><h3> Fast &amp; SEO Ready</h3><p>Lightweight pages that load quickly and rank well.</p></div>
+<div class="card rv"><h3> Mobile First Design</h3><p>Looks great on every phone, tablet and laptop.</p></div>
+<div class="card rv"><h3> Secure &amp; Reliable</h3><p>Clean code, safe practices and ongoing support.</p></div></div>
 <div class="skills"><span>HTML / CSS</span><span>JavaScript</span><span>Python</span><span>SQL &amp; Databases</span><span>Networking</span><span>Cybersecurity</span><span>Git</span><span>Linux</span></div></section>
 
 <section id="work"><span class="eyebrow">• Portfolio</span><h2>Recent Work</h2>
@@ -123,7 +123,7 @@ try{var s=JSON.parse(ld("det")||"null");if(s)for(var k in s)D[k]=s[k]}catch(e){}
 function render(){
  $("nm").textContent=D.name;
  var h='<a href="tel:'+D.phone.replace(/\s/g,"")+'">📞 <span>'+D.phone+'</span></a><a href="https://wa.me/'+D.wa+'" target="_blank" rel="noopener">💬 <span>WhatsApp me</span></a><a href="mailto:'+D.mail+'">✉️ <span>'+D.mail+'</span></a><a href="#contact">📍 <span>'+D.loc+'</span></a>';
- if(D.link)h+='<a href="'+D.link+'" target="_blank" rel="noopener">🔗 <span>Social profile</span></a>';
+ if(D.link)h+='<a href="'+D.link+'" target="_blank" rel="noopener"> <span>Social profile</span></a>';
  $("cl").innerHTML=h;
 }
 render();
