@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth dark">
 <head>
@@ -124,12 +123,6 @@
             border-color: rgba(6, 182, 212, 0.35);
         }
 
-        /* Drag-and-Drop Active Highlight */
-        .drop-active {
-            border-color: #06b6d4 !important;
-            box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.35), 0 0 30px rgba(139, 92, 246, 0.25) !important;
-        }
-
         /* Animated Geometric AT Logo */
         .at-logo-hex {
             transform-origin: center;
@@ -166,7 +159,7 @@
         <div class="absolute bottom-10 left-1/3 w-[26rem] h-[26rem] bg-blue-600/15 rounded-full mix-blend-screen filter blur-[130px] animate-blob" style="animation-delay: 5s;"></div>
     </div>
 
-    <!-- Custom Toast Notification (No alert/confirm) -->
+    <!-- Custom Toast Notification -->
     <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
         <div class="glass px-5 py-3.5 rounded-2xl border border-emerald-500/30 shadow-2xl shadow-emerald-500/10 flex items-center gap-3">
             <div class="w-8 h-8 rounded-full bg-emerald-500/20 flex items-center justify-center text-emerald-400">
@@ -308,29 +301,20 @@
                     </div>
                 </div>
 
-                <!-- Right: 3D Parallax Tilt Portrait Card with Drag-and-Drop / Click Upload -->
+                <!-- Right: Locked 3D Parallax Tilt Portrait Card -->
                 <div class="lg:col-span-5 flex justify-center">
                     <div id="hero-tilt-stage" class="w-72 sm:w-80 lg:w-96 aspect-[4/5] animate-float">
                         <div id="hero-tilt-card" class="relative w-full h-full">
                             <div class="absolute -inset-4 bg-gradient-to-tr from-cyan-500/30 via-violet-500/30 to-blue-500/25 rounded-[2.5rem] blur-2xl opacity-80 pointer-events-none"></div>
 
-                            <!-- Interactive Photo Slot -->
-                            <div class="photo-slot relative w-full h-full rounded-[2rem] p-2 glass border border-white/15 shadow-2xl overflow-hidden cursor-pointer group" data-slot="hero" title="Click or drag & drop your photo here">
-                                <input type="file" accept="image/*" class="hidden photo-input">
+                            <!-- Locked Photo Slot -->
+                            <div class="relative w-full h-full rounded-[2rem] p-2 glass border border-white/15 shadow-2xl overflow-hidden group">
                                 <img
-                                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=85"
+                                    src="portrait.jpg"
                                     onerror="this.src='https://placehold.co/800x1000/0f0f17/06b6d4?text=Alol+Thiel'"
                                     alt="Alol Thiel Portrait"
                                     class="w-full h-full object-cover rounded-[1.5rem] transition-transform duration-700 group-hover:scale-105"
                                 >
-                                <!-- Hover Upload Overlay -->
-                                <div class="absolute inset-2 rounded-[1.5rem] bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-center p-4">
-                                    <div class="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-cyan-300 mb-3">
-                                        <i data-lucide="upload-cloud" class="w-6 h-6"></i>
-                                    </div>
-                                    <p class="text-sm font-semibold text-white">Drop Your Photo Here</p>
-                                    <p class="text-xs text-slate-300 mt-1">or click to upload live</p>
-                                </div>
                             </div>
 
                             <!-- Floating Stat Badges -->
@@ -359,7 +343,7 @@
             </div>
         </section>
 
-        <!-- ABOUT / PHOTO GALLERY SECTION (3 Additional Uploadable Photo Slots) -->
+        <!-- ABOUT / PHOTO GALLERY SECTION (Locked to Your Photos) -->
         <section id="about" class="py-24 px-4 sm:px-6">
             <div class="max-w-6xl mx-auto">
                 <div class="reveal text-center max-w-2xl mx-auto mb-14 space-y-3">
@@ -368,59 +352,41 @@
                     </div>
                     <h2 class="text-3xl sm:text-5xl font-bold text-white tracking-tight">Meet Alol Thiel</h2>
                     <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
-                        I build reliable software from database architecture to crisp, responsive interfaces. Click or drag-and-drop your own pictures onto any slot below to preview them live.
+                        I build reliable software from database architecture to crisp, responsive interfaces.
                     </p>
                 </div>
 
                 <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-6">
                     <!-- Gallery Slot 1 -->
-                    <div class="photo-slot spotlight-card relative rounded-3xl p-2 glass border border-white/10 cursor-pointer group h-72" data-slot="gallery-1">
-                        <input type="file" accept="image/*" class="hidden photo-input">
+                    <div class="spotlight-card relative rounded-3xl p-2 glass border border-white/10 group h-72">
                         <img
-                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80"
+                            src="workspace.jpg"
                             onerror="this.src='https://placehold.co/700x500/0f0f17/06b6d4?text=Workspace+Photo'"
                             alt="Developer Workspace"
                             class="w-full h-full object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105"
                         >
-                        <div class="absolute inset-2 rounded-2xl bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-center p-4 z-10">
-                            <i data-lucide="image-plus" class="w-7 h-7 text-cyan-300 mb-2"></i>
-                            <p class="text-sm font-semibold text-white">Replace Photo 1</p>
-                            <p class="text-xs text-slate-300">Click or drag &amp; drop</p>
-                        </div>
                         <span class="absolute bottom-4 left-4 glass px-3 py-1 rounded-full text-[11px] font-mono text-white z-10">My Workspace</span>
                     </div>
 
                     <!-- Gallery Slot 2 -->
-                    <div class="photo-slot spotlight-card relative rounded-3xl p-2 glass border border-white/10 cursor-pointer group h-72" data-slot="gallery-2">
-                        <input type="file" accept="image/*" class="hidden photo-input">
+                    <div class="spotlight-card relative rounded-3xl p-2 glass border border-white/10 group h-72">
                         <img
-                            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80"
+                            src="coding.jpg"
                             onerror="this.src='https://placehold.co/700x500/0f0f17/8b5cf6?text=Coding+Photo'"
                             alt="Building Software"
                             class="w-full h-full object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105"
                         >
-                        <div class="absolute inset-2 rounded-2xl bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-center p-4 z-10">
-                            <i data-lucide="image-plus" class="w-7 h-7 text-violet-300 mb-2"></i>
-                            <p class="text-sm font-semibold text-white">Replace Photo 2</p>
-                            <p class="text-xs text-slate-300">Click or drag &amp; drop</p>
-                        </div>
                         <span class="absolute bottom-4 left-4 glass px-3 py-1 rounded-full text-[11px] font-mono text-white z-10">In Action</span>
                     </div>
 
                     <!-- Gallery Slot 3 -->
-                    <div class="photo-slot spotlight-card relative rounded-3xl p-2 glass border border-white/10 cursor-pointer group h-72" data-slot="gallery-3">
-                        <input type="file" accept="image/*" class="hidden photo-input">
+                    <div class="spotlight-card relative rounded-3xl p-2 glass border border-white/10 group h-72">
                         <img
-                            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80"
+                            src="teamwork.jpg"
                             onerror="this.src='https://placehold.co/700x500/0f0f17/10b981?text=Collaboration+Photo'"
                             alt="Team Collaboration"
                             class="w-full h-full object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105"
                         >
-                        <div class="absolute inset-2 rounded-2xl bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-center p-4 z-10">
-                            <i data-lucide="image-plus" class="w-7 h-7 text-emerald-300 mb-2"></i>
-                            <p class="text-sm font-semibold text-white">Replace Photo 3</p>
-                            <p class="text-xs text-slate-300">Click or drag &amp; drop</p>
-                        </div>
                         <span class="absolute bottom-4 left-4 glass px-3 py-1 rounded-full text-[11px] font-mono text-white z-10">Teamwork</span>
                     </div>
                 </div>
@@ -494,7 +460,7 @@
                     </div>
                 </div>
 
-                <!-- Projects Grid (Populated via JS for smooth filtering & modals) -->
+                <!-- Projects Grid -->
                 <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
             </div>
         </section>
@@ -630,7 +596,7 @@
             tiltCard.style.transform = 'rotateY(0deg) rotateX(0deg)';
         });
 
-        // Toast Helper (No alert/confirm)
+        // Toast Helper
         function showToast(title, desc) {
             const toast = document.getElementById('toast');
             document.getElementById('toast-title').textContent = title;
@@ -638,36 +604,6 @@
             toast.classList.remove('translate-y-24', 'opacity-0');
             setTimeout(() => toast.classList.add('translate-y-24', 'opacity-0'), 3200);
         }
-
-        // Drag-and-drop & Click-to-Upload Photo Slots
-        function loadImageFile(file, imgEl) {
-            if (!file || !file.type.startsWith('image/')) {
-                showToast('Invalid file', 'Please drop or select a valid image file.');
-                return;
-            }
-            const reader = new FileReader();
-            reader.onload = (e) => {
-                imgEl.src = e.target.result;
-                showToast('Photo Updated!', 'Previewing your picture live.');
-            };
-            reader.readAsDataURL(file);
-        }
-
-        document.querySelectorAll('.photo-slot').forEach(slot => {
-            const input = slot.querySelector('.photo-input');
-            const img = slot.querySelector('img');
-            slot.addEventListener('click', () => input.click());
-            input.addEventListener('change', (e) => { if (e.target.files[0]) loadImageFile(e.target.files[0], img); });
-            ['dragenter', 'dragover'].forEach(evt => {
-                slot.addEventListener(evt, (e) => { e.preventDefault(); slot.classList.add('drop-active'); });
-            });
-            ['dragleave', 'drop'].forEach(evt => {
-                slot.addEventListener(evt, (e) => { e.preventDefault(); slot.classList.remove('drop-active'); });
-            });
-            slot.addEventListener('drop', (e) => {
-                if (e.dataTransfer.files[0]) loadImageFile(e.dataTransfer.files[0], img);
-            });
-        });
 
         // Spotlight hover tracking helper
         function bindSpotlights() {
@@ -803,7 +739,7 @@
             if (e.target === modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); }
         });
 
-        // Copy Email (iFrame-safe)
+        // Copy Email
         function copyEmail() {
             const el = document.createElement('input');
             el.value = 'hello@alolthiel.dev';
@@ -829,4 +765,3 @@
     </script>
 </body>
 </html>
-```
