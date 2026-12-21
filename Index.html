@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eng Alol Thiel | Software Engineer &amp; Web Developer</title>
+<meta name="claude:search" content="Personal portfolio website of Eng Alol Thiel, a software engineer and web developer. Visitors see services, pricing, projects and contact options such as WhatsApp, email and a message form. Dark navy design with yellow and teal accents, similar to a modern developer landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#050b1f;--card:#0b1633;--line:#1d2c52;--tx:#f1f5ff;--mut:#9fb0d3;--y:#ffd21e;--t:#19e3c2;--b:#3b82f6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#f4f7ff;--card:#fff;--line:#d5def5;--tx:#0b1633;--mut:#51628a;--y:#e0a800;--t:#0aa58c}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f7ff;--card:#fff;--line:#d5def5;--tx:#0b1633;--mut:#51628a;--y:#e0a800;--t:#0aa58c}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:radial-gradient(circle at 85% 8%,#19e3c222,transparent 40%),radial-gradient(circle at 0 40%,#3b82f622,transparent 40%),var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1050px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;line-height:1.1;letter-spacing:.5px}.logo b{color:var(--y);display:block}.logo small{display:block;font-size:9px;font-weight:500;color:var(--mut)}
+nav{display:flex;gap:22px;align-items:center}nav a{color:var(--mut);font-size:15px}nav a:hover{color:var(--y)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:99px;font-weight:700;border:1px solid var(--line);cursor:pointer;background:none;color:var(--tx);font-size:15px}
+.btn.p{background:linear-gradient(90deg,var(--y),#ffb800);color:#111;border:0}
+.btn.o{border-color:var(--y)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:6px 10px;font-size:18px}
+@media(max-width:700px){#menu{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:18px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding:50px 0}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:10px;padding:5px 12px;font-size:13px;margin-bottom:16px}
+.tag i{display:inline-block;width:8px;height:8px;background:#22e06b;border-radius:50%;margin-right:7px}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.08;font-weight:800}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.hl{color:var(--y)}.sub{font-size:clamp(22px,3.5vw,30px);font-weight:700;margin:14px 0}
+.lead{color:var(--mut);max-width:520px;margin-bottom:24px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.photo{position:relative;justify-self:center;width:min(330px,80vw);aspect-ratio:4/5;border-radius:28px;border:1px solid var(--line);background:linear-gradient(160deg,#143a7a,#0b1633 60%,#0e5a56);overflow:hidden;display:grid;place-items:center;box-shadow:0 20px 60px #0006}
+.photo img{width:100%;height:100%;object-fit:cover;display:none}
+.photo .ini{font-size:90px;font-weight:800;color:var(--y);opacity:.9}
+.photo label{position:absolute;bottom:10px;right:10px;background:#000a;color:#fff;font-size:12px;padding:6px 12px;border-radius:99px;cursor:pointer}
+.chip{position:absolute;background:color-mix(in srgb,var(--card) 85%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:13px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:18px;background:var(--card);padding:18px;text-align:center}
+.stats b{display:block;font-size:clamp(24px,4vw,36px)}.stats span{color:var(--mut);font-size:14px}.stats div:nth-child(2) b{color:var(--t)}
+section{padding:56px 0}
+.eyebrow{color:var(--t);font-size:12px;letter-spacing:2px;font-weight:700;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--t)}
+.ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--b),var(--t));margin-bottom:12px}
+.price{color:var(--y);font-size:26px;font-weight:800;margin-top:10px}.card p{color:var(--mut);font-size:15px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.skills span{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 16px;font-size:14px}
+.filters{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}.filters button{background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:6px 16px;cursor:pointer}.filters .on{background:var(--y);color:#111;border-color:var(--y)}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}@media(max-width:800px){.contact{grid-template-columns:1fr}}
+.cl a{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);background:var(--card);border-radius:14px;margin-bottom:10px}.cl a:hover{border-color:var(--y)}
+input,textarea{width:100%;padding:12px 14px;margin-bottom:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--tx);font:inherit}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mut);font-size:14px;text-align:center}
+#panel{position:fixed;inset:0;background:#000a;display:none;place-items:center;z-index:50;padding:16px}#panel.on{display:grid}
+#panel form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;width:min(440px,100%);max-height:90vh;overflow:auto}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+.toast{color:var(--t);min-height:22px;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="#top" class="logo">ENG ALOL<b>THIEL</b><small>SOFTWARE ENGINEER</small></a>
+<button id="menu" aria-label="Menu">☰</button>
+<nav id="nav"><a href="#services">Services</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact" class="btn o">Let’s Talk</a><button class="btn" id="theme" aria-label="Toggle theme">🌓</button></nav>
+</div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+<div>
+<span class="tag"><i></i>Available for New Projects</span>
+<h1>Hi I’m<br><span id="nm">Eng Alol Thiel</span></h1>
+<div class="sub">I Build <span class="hl" id="typed">Websites</span> That<br>Grow Your Business</div>
+<p class="lead">I’m a software engineer helping businesses look professional, attract customers and sell more online with fast, modern and results-driven websites and systems.</p>
+<div class="row"><a href="#contact" class="btn p">Start Your Project →</a><a href="#work" class="btn">▶ View My Work</a></div>
+<p style="margin-top:20px;color:var(--mut);font-size:14px">★★★★★ Trusted by clients worldwide</p>
+</div>
+<div class="photo" id="photo"><span class="ini">AT</span><img id="pimg" alt="Eng Alol Thiel"><label>📷 Change photo<input type="file" id="pfile" accept="image/*" hidden></label>
+<span class="chip" style="top:16px;left:14px">⚡ Fast Delivery</span><span class="chip" style="top:60px;right:14px">📱 100% Responsive</span></div>
+</div>
+
+<div class="stats rv"><div><b data-n="120" data-s="+">0</b><span>Projects Completed</span></div><div><b data-n="98" data-s="%">0</b><span>Client Satisfaction</span></div><div><b data-n="3" data-s="+">0</b><span>Years Experience</span></div></div>
+
+<section id="services"><span class="eyebrow">• Our Services</span><h2>What I Can Build For You</h2>
+<div class="grid">
+<div class="card rv"><div class="ic">🖥️</div><h3>Business Website</h3><p>Professional &amp; credible online presence.</p><div class="price">From $150</div></div>
+<div class="card rv"><div class="ic">🛍️</div><h3>Online Store</h3><p>Sell products 24/7 with easy checkout.</p><div class="price">From $250</div></div>
+<div class="card rv"><div class="ic">🚀</div><h3>Landing Page</h3><p>High-converting pages for ads &amp; campaigns.</p><div class="price">From $80</div></div>
+<div class="card rv"><div class="ic">🗄️</div><h3>Database &amp; Systems</h3><p>Custom management systems and databases.</p><div class="price">Let’s talk</div></div>
+</div></section>
+
+<section id="skills"><span class="eyebrow">• Why choose me</span><h2>Built for Speed, Sales &amp; Success</h2>
+<div class="grid">
+<div class="card rv"><h3>⚡ Fast &amp; SEO Ready</h3><p>Lightweight pages that load quickly and rank well.</p></div>
+<div class="card rv"><h3>📱 Mobile First Design</h3><p>Looks great on every phone, tablet and laptop.</p></div>
+<div class="card rv"><h3>🔒 Secure &amp; Reliable</h3><p>Clean code, safe practices and ongoing support.</p></div></div>
+<div class="skills"><span>HTML / CSS</span><span>JavaScript</span><span>Python</span><span>SQL &amp; Databases</span><span>Networking</span><span>Cybersecurity</span><span>Git</span><span>Linux</span></div></section>
+
+<section id="work"><span class="eyebrow">• Portfolio</span><h2>Recent Work</h2>
+<div class="filters" id="flt"><button class="on" data-f="all">All</button><button data-f="web">Websites</button><button data-f="sys">Systems</button></div>
+<div class="grid" id="works"></div></section>
+
+<section id="contact"><span class="eyebrow">• Contact</span><h2>Let’s Build Something Great</h2>
+<div class="contact" style="margin-top:20px">
+<div class="cl" id="cl"></div>
+<form id="cf"><input id="fn" placeholder="Your name" required><input id="fe" type="email" placeholder="Your email" required><textarea id="fm" rows="5" placeholder="Tell me about your project" required></textarea>
+<button class="btn p" type="submit">Send via WhatsApp / Email</button><div class="toast" id="ts"></div></form>
+</div></section>
+</main>
+<footer>© <span id="yr"></span> Eng Alol Thiel · Software Engineer · <a href="#" id="edit" style="text-decoration:underline">Edit my details</a></footer>
+
+<div id="panel"><form id="ef"><h3 style="margin-bottom:12px">Edit my details</h3>
+<input id="e_name" placeholder="Full name"><input id="e_phone" placeholder="Phone (e.g. +211 9xx xxx xxx)"><input id="e_wa" placeholder="WhatsApp number (digits only, e.g. 2119xxxxxxx)"><input id="e_mail" placeholder="Email"><input id="e_loc" placeholder="Location (e.g. Juba, South Sudan)"><input id="e_fb" placeholder="Facebook / LinkedIn / GitHub link">
+<div class="row"><button class="btn p" type="submit">Save</button><button class="btn" type="button" id="cancel">Cancel</button></div>
+<p style="color:var(--mut);font-size:12px;margin-top:10px">Saved only in this browser. Send your details to Claude to have them built permanently into the page.</p></form></div>
+
+<script>
+var D={name:"Eng Alol Thiel",phone:"+211 000 000 000",wa:"211000000000",mail:"yourname@email.com",loc:"Juba, South Sudan",link:""};
+var $=function(i){return document.getElementById(i)};
+function ld(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function sv(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+try{var s=JSON.parse(ld("det")||"null");if(s)for(var k in s)D[k]=s[k]}catch(e){}
+function render(){
+ $("nm").textContent=D.name;
+ var h='<a href="tel:'+D.phone.replace(/\s/g,"")+'">📞 <span>'+D.phone+'</span></a><a href="https://wa.me/'+D.wa+'" target="_blank" rel="noopener">💬 <span>WhatsApp me</span></a><a href="mailto:'+D.mail+'">✉️ <span>'+D.mail+'</span></a><a href="#contact">📍 <span>'+D.loc+'</span></a>';
+ if(D.link)h+='<a href="'+D.link+'" target="_blank" rel="noopener">🔗 <span>Social profile</span></a>';
+ $("cl").innerHTML=h;
+}
+render();
+$("yr").textContent=new Date().getFullYear();
+$("menu").onclick=function(){$("nav").classList.toggle("open")};
+$("nav").onclick=function(){$("nav").classList.remove("open")};
+$("theme").onclick=function(){var r=document.documentElement,d=r.dataset.theme==="dark"||(!r.dataset.theme&&!matchMedia("(prefers-color-scheme:light)").matches);r.dataset.theme=d?"light":"dark";sv("th",r.dataset.theme)};
+if(ld("th"))document.documentElement.dataset.theme=ld("th");
+// photo
+function showImg(u){$("pimg").src=u;$("pimg").style.display="block";document.querySelector(".ini").style.display="none"}
+if(ld("ph"))showImg(ld("ph"));
+$("pfile").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var c=document.createElement("canvas"),m=700,sc=Math.min(1,m/Math.max(im.width,im.height));c.width=im.width*sc;c.height=im.height*sc;c.getContext("2d").drawImage(im,0,0,c.width,c.height);var u=c.toDataURL("image/jpeg",.85);showImg(u);sv("ph",u)};im.src=r.result};r.readAsDataURL(f)};
+// typing
+var w=["Websites","Online Stores","Software","Systems"],wi=0,ci=0,del=false,el=$("typed");
+(function t(){var cur=w[wi];ci+=del?-1:1;el.textContent=cur.slice(0,ci);var sp=del?50:110;if(!del&&ci===cur.length){del=true;sp=1400}else if(del&&ci===0){del=false;wi=(wi+1)%w.length;sp=300}setTimeout(t,sp)})();
+// works
+var W=[["web","Business Website","Corporate site with services and contact."],["web","Online Store","E-commerce with cart and checkout."],["sys","National Examination Database System","Database system managing exam records."],["sys","Hotspot Voucher System","MikroTik hotspot with user manager vouchers."],["web","Landing Page","Campaign page built to convert visitors."]];
+function showW(f){$("works").innerHTML=W.filter(function(x){return f==="all"||x[0]===f}).map(function(x){return '<div class="card"><div class="ic">'+(x[0]==="web"?"🌐":"⚙️")+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>'}).join("")}
+showW("all");
+$("flt").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.classList.remove("on")});b.classList.add("on");showW(b.dataset.f)};
+// reveal + counters
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add("in");e.target.querySelectorAll("[data-n]").forEach(function(n){var T=+n.dataset.n,i=0,st=setInterval(function(){i+=Math.ceil(T/40);if(i>=T){i=T;clearInterval(st)}n.textContent=i+n.dataset.s},30)});io.unobserve(e.target)})},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(x){io.observe(x)});
+// contact form
+$("cf").onsubmit=function(e){e.preventDefault();var m="Hello "+D.name+", I’m "+$("fn").value+" ("+$("fe").value+"). "+$("fm").value;
+ window.open("https://wa.me/"+D.wa+"?text="+encodeURIComponent(m),"_blank");
+ $("ts").innerHTML='Opening WhatsApp… or <a href="mailto:'+D.mail+'?subject=Project%20enquiry&body='+encodeURIComponent(m)+'" style="text-decoration:underline">send by email</a>.'};
+// edit panel
+$("edit").onclick=function(e){e.preventDefault();$("e_name").value=D.name;$("e_phone").value=D.phone;$("e_wa").value=D.wa;$("e_mail").value=D.mail;$("e_loc").value=D.loc;$("e_fb").value=D.link;$("panel").classList.add("on")};
+$("cancel").onclick=function(){$("panel").classList.remove("on")};
+$("ef").onsubmit=function(e){e.preventDefault();D={name:$("e_name").value||D.name,phone:$("e_phone").value,wa:$("e_wa").value.replace(/\D/g,""),mail:$("e_mail").value,loc:$("e_loc").value,link:$("e_fb").value};sv("det",JSON.stringify(D));render();$("panel").classList.remove("on")};
+</script>
+</body>
+</html>
