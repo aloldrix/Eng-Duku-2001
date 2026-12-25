@@ -790,8 +790,14 @@
 
         // Download Resume placeholder toast
         function downloadResume() {
-            showToast('Resume Ready', 'Link your PDF file to download Alol Thiel\'s CV.');
-        }
+    const link = document.createElement('a');
+    link.href = 'resume.pdf';
+    link.download = 'Alol-Thiel-Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    showToast('Downloading Resume', 'Alol-Thiel-Resume.pdf');
+}
 
         // Contact Form submit
         document.getElementById('contact-form').addEventListener('submit', (e) => {
